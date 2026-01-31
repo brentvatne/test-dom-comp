@@ -9,7 +9,8 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.brents.test-dom-comp"
     },
     "android": {
       "adaptiveIcon": {
@@ -43,6 +44,21 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "614c834e-72e2-4aa0-8beb-b5081504ffe5"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/614c834e-72e2-4aa0-8beb-b5081504ffe5",
+      "requestHeaders": {
+        "expo-channel-name": "production"
+      }
     }
   }
 }
